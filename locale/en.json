@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Clear chat",
+    "description": "Adds a Clear chat command: the /clear composer command and a Cmd/Ctrl+Alt+C shortcut that open a fresh blank conversation and move the current session to the archive (restorable)."
+  }
+}
